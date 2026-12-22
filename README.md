@@ -1,5 +1,7 @@
 # Möwenfunk / Seagull Radio
 
+![The seagull stands on an island and aims a long leap for the letter O in SOS. Yellow bars below the posts show three dashes.](screenshot.png)
+
 Learn Morse code by hopping a seagull across the sea. Tap for a short hop, hold for a long leap: the gaps between the posts are the code. Once you know a letter, its posts sink and you jump from memory. Plays in the browser on phone and desktop, in English and German.
 
 Morsen lernen als Browserspiel: Eine Möwe hüpft über Pfähle im Meer. Kurz tippen ist ein kleiner Hüpfer, lang halten ein weiter Sprung, und die Abstände der Pfähle sind der Morsecode. Nach je zehn Wörtern lädt ein Hafen zum Aufhören ein.
